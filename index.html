@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -72,8 +71,12 @@ body {
     transform:translateY(-70px) rotate(0);
     opacity:0;
   }
-  10% {opacity:.85}
-  85% {opacity:.75}
+  10% {
+    opacity:.85;
+  }
+  85% {
+    opacity:.75;
+  }
   100% {
     transform:translateY(110vh) rotate(360deg);
     opacity:0;
@@ -457,8 +460,12 @@ footer {
 }
 
 @keyframes heartbeat {
-  0%,100% {transform:scale(1)}
-  50% {transform:scale(1.2)}
+  0%,100% {
+    transform:scale(1);
+  }
+  50% {
+    transform:scale(1.2);
+  }
 }
 
 /* MP3 MUSIC PLAYER */
@@ -533,7 +540,10 @@ footer {
 /* MOBILE */
 
 @media(max-width:700px) {
-  #countdownPage::before {inset:10px}
+
+  #countdownPage::before {
+    inset:10px;
+  }
 
   .countdown {
     gap:8px;
@@ -545,7 +555,9 @@ footer {
     padding:15px 8px;
   }
 
-  .time-number {font-size:34px}
+  .time-number {
+    font-size:34px;
+  }
 
   .time-label {
     font-size:10px;
@@ -553,11 +565,21 @@ footer {
   }
 
   .countdown-title,
-  .hero-title {letter-spacing:4px}
+  .hero-title {
+    letter-spacing:4px;
+  }
 
-  .letter {padding:40px 25px}
-  .chapter {margin-bottom:90px}
-  .rose {font-size:17px!important}
+  .letter {
+    padding:40px 25px;
+  }
+
+  .chapter {
+    margin-bottom:90px;
+  }
+
+  .rose {
+    font-size:17px!important;
+  }
 
   .music-controls {
     top:8px;
@@ -584,11 +606,15 @@ footer {
 <!-- ALFAAZ MP3 MUSIC PLAYER -->
 
 <div class="music-controls" role="group" aria-label="Alfaaz music controls">
+
   <span class="music-status" id="musicStatus" aria-live="polite">
     ♫ Alfaaz
   </span>
+
   <button type="button" id="musicToggle">▶ Play</button>
+
   <button type="button" id="musicReplay">↺ Replay</button>
+
 </div>
 
 <audio
@@ -611,9 +637,11 @@ footer {
 <!-- COUNTDOWN PAGE -->
 
 <section id="countdownPage">
+
   <div class="countdown-content">
 
     <div class="countdown-small">A Story That Began</div>
+
     <div class="countdown-urdu">ہماری کہانی</div>
 
     <h1 class="countdown-title">OUR STORY</h1>
@@ -652,6 +680,7 @@ footer {
     <div class="countdown-heart">❤️</div>
 
   </div>
+
 </section>
 
 <!-- REVEAL PAGE -->
@@ -661,6 +690,7 @@ footer {
   <!-- OPENING -->
 
   <section class="reveal-opening">
+
     <div class="hero-content">
 
       <div class="small-line">
@@ -680,16 +710,21 @@ footer {
       </p>
 
     </div>
+
   </section>
 
   <!-- STORY -->
 
   <section class="story-section">
+
     <div class="story-container">
 
       <div class="chapter">
+
         <div class="chapter-number">OUR STORY</div>
-        <h2 class="chapter-title">You, Me &amp; Our Story</h2>
+
+        <h2 class="chapter-title">You, Me & Our Story</h2>
+
         <div class="chapter-urdu">آپ، میں اور ہماری کہانی</div>
 
         <p class="chapter-text">
@@ -702,18 +737,25 @@ footer {
           <br><br>
           Ours is one of those stories.
         </p>
+
       </div>
 
       <div class="date-card">
+
         <div class="years">31.12.2014 — 31.12.2026</div>
+
         <div class="years-small">
           12 Years • One Story • Us
         </div>
+
       </div>
 
       <div class="chapter">
+
         <div class="chapter-number">Chapter I</div>
+
         <h2 class="chapter-title">The Beginning</h2>
+
         <div class="chapter-urdu">آغاز</div>
 
         <p class="chapter-text">
@@ -733,11 +775,15 @@ footer {
           <br><br>
           We just knew we had each other.
         </p>
+
       </div>
 
       <div class="chapter">
+
         <div class="chapter-number">Chapter II</div>
+
         <h2 class="chapter-title">The Journey</h2>
+
         <div class="chapter-urdu">ہمارا سفر</div>
 
         <p class="chapter-text">
@@ -759,11 +805,15 @@ footer {
           <br><br>
           Together.
         </p>
+
       </div>
 
       <div class="chapter">
+
         <div class="chapter-number">Chapter III</div>
+
         <h2 class="chapter-title">The Little Things</h2>
+
         <div class="chapter-urdu">وہ چھوٹی چھوٹی خوشیاں</div>
 
         <p class="chapter-text">
@@ -787,11 +837,15 @@ footer {
           <br><br>
           All those little things quietly became our life together.
         </p>
+
       </div>
 
       <div class="chapter">
+
         <div class="chapter-number">Chapter IV</div>
+
         <h2 class="chapter-title">The World We Built</h2>
+
         <div class="chapter-urdu">ہماری دنیا</div>
 
         <p class="chapter-text">
@@ -813,14 +867,17 @@ footer {
           <br><br>
           Our daughter.
         </p>
+
       </div>
 
     </div>
+
   </section>
 
   <!-- FAMILY -->
 
   <section class="family-section">
+
     <div class="family-content">
 
       <h2 class="family-title">Our Little World</h2>
@@ -836,11 +893,13 @@ footer {
       </p>
 
     </div>
+
   </section>
 
   <!-- LOVE LETTER -->
 
   <section class="letter-section">
+
     <div class="letter">
 
       <h2 class="letter-heading">For You ❤️</h2>
@@ -885,11 +944,13 @@ footer {
       </div>
 
     </div>
+
   </section>
 
   <!-- FINAL -->
 
   <section class="final-section">
+
     <div class="final-content">
 
       <div class="final-urdu">
@@ -909,6 +970,7 @@ footer {
       <div class="final-heart">❤️</div>
 
     </div>
+
   </section>
 
   <footer>
@@ -924,16 +986,16 @@ footer {
    COUNTDOWN SETTINGS
 
    TEST_MODE = true  -> 30-second test
-   TEST_MODE = false -> Real anniversary countdown
+   TEST_MODE = false -> Real countdown
 
-   Anniversary:
-   31 December 2026, 12:00 AM Pakistan time
-===================================================== */
+   Reveal:
+   31 December 2026, 12:00 AM Qatar time
+   ===================================================== */
 
 const TEST_MODE = false;
 
 const realTargetDate =
-  new Date("2026-12-31T00:00:00+05:00").getTime();
+  new Date("2026-12-31T00:00:00+03:00").getTime();
 
 const testTargetDate = Date.now() + 30000;
 
@@ -967,6 +1029,7 @@ let countdownInterval = null;
 /* SHOW REVEAL */
 
 function showReveal() {
+
   if (hasRevealed) return;
 
   hasRevealed = true;
@@ -977,6 +1040,7 @@ function showReveal() {
   }
 
   countdownPage.style.display = "none";
+
   reveal.style.display = "block";
 
   document.title = "Our Story ❤️";
@@ -987,6 +1051,7 @@ function showReveal() {
 /* UPDATE COUNTDOWN */
 
 function updateCountdown() {
+
   if (hasRevealed) return;
 
   const distance = targetDate - Date.now();
@@ -997,17 +1062,19 @@ function updateCountdown() {
   }
 
   const days = Math.floor(distance / 86400000);
+
   const hours = Math.floor(
     (distance % 86400000) / 3600000
   );
+
   const minutes = Math.floor(
     (distance % 3600000) / 60000
   );
+
   const seconds = Math.floor(
     (distance % 60000) / 1000
   );
 
-  
   daysElement.textContent =
     String(days).padStart(2, "0");
 
@@ -1021,190 +1088,223 @@ function updateCountdown() {
     String(seconds).padStart(2, "0");
 }
 
-// Start the countdown immediately
+/* START COUNTDOWN */
+
 updateCountdown();
 
-// Refresh every second
-countdownInterval = setInterval(updateCountdown, 1000);
+if (!hasRevealed) {
+  countdownInterval = setInterval(
+    updateCountdown,
+    1000
+  );
 }
 
 /* =====================================================
- FALLING ROSES
- ===================================================== */
+   FALLING ROSES
+   ===================================================== */
 
 const roseContainer =
- document.getElementById("roseContainer");
+  document.getElementById("roseContainer");
 
 function createRose() {
- const rose = document.createElement("div");
 
-rose.className = "rose";
- rose.textContent = "🌹";
+  const rose = document.createElement("div");
 
-rose.style.left =
- Math.random() * 100 + "vw";
+  rose.className = "rose";
+  rose.textContent = "🌹";
 
-rose.style.fontSize =
- (Math.random() * 18 + 16) + "px";
+  rose.style.left =
+    Math.random() * 100 + "vw";
 
-const fallDuration =
- Math.random() * 7 + 7;
+  rose.style.fontSize =
+    (Math.random() * 18 + 16) + "px";
 
-rose.style.animationDuration =
- fallDuration + "s";
+  const fallDuration =
+    Math.random() * 7 + 7;
 
-rose.style.animationDelay =
- Math.random() * 2 + "s";
+  rose.style.animationDuration =
+    fallDuration + "s";
 
-roseContainer.appendChild(rose);
+  rose.style.animationDelay =
+    Math.random() * 2 + "s";
 
-setTimeout(function () {
- rose.remove();
- }, (fallDuration + 3) * 1000);
- }
+  roseContainer.appendChild(rose);
+
+  setTimeout(function() {
+    rose.remove();
+  }, (fallDuration + 3) * 1000);
+}
 
 setInterval(createRose, 650);
 
 for (let i = 0; i < 8; i++) {
- setTimeout(createRose, i * 350);
- }
+  setTimeout(createRose, i * 350);
+}
 
 /* =====================================================
- ALFAAZ MP3 MUSIC PLAYER
+   ALFAAZ MP3 MUSIC PLAYER
 
-Music file:
- assets/our-song.mp3
+   Music file:
+   assets/our-song.mp3
 
-No YouTube player.
- ===================================================== */
+   No YouTube player.
+   ===================================================== */
 
 const musicToggle =
- document.getElementById("musicToggle");
+  document.getElementById("musicToggle");
 
 const musicReplay =
- document.getElementById("musicReplay");
+  document.getElementById("musicReplay");
 
 const musicStatus =
- document.getElementById("musicStatus");
+  document.getElementById("musicStatus");
 
 const musicPrompt =
- document.getElementById("musicPrompt");
+  document.getElementById("musicPrompt");
 
 const musicPromptButton =
- document.getElementById("musicPromptButton");
+  document.getElementById("musicPromptButton");
 
 const audio =
- document.getElementById("storyAudio");
+  document.getElementById("storyAudio");
 
 let manuallyPaused = false;
 
 /* UPDATE MUSIC STATUS */
 
 function setStatus(message) {
- musicStatus.textContent = message;
- }
+  musicStatus.textContent = message;
+}
 
 /* PLAY MUSIC */
 
 async function musicPlay() {
- manuallyPaused = false;
 
-try {
- await audio.play();
+  manuallyPaused = false;
 
-if (audio.paused) return;
+  try {
 
-musicToggle.textContent = "Ⅱ Pause";
- setStatus("♫ Alfaaz · Playing");
- musicPrompt.hidden = true;
+    await audio.play();
 
-} catch (error) {
- if (manuallyPaused) return;
+    if (audio.paused) return;
 
-musicToggle.textContent = "▶ Play";
- setStatus("♫ Tap Play");
- musicPrompt.hidden = false;
- }
- }
+    musicToggle.textContent = "Ⅱ Pause";
+
+    setStatus("♫ Alfaaz · Playing");
+
+    musicPrompt.hidden = true;
+
+  } catch (error) {
+
+    if (manuallyPaused) return;
+
+    musicToggle.textContent = "▶ Play";
+
+    setStatus("♫ Tap Play");
+
+    musicPrompt.hidden = false;
+  }
+}
 
 /* PAUSE MUSIC */
 
 function musicPause() {
- manuallyPaused = true;
 
-audio.pause();
+  manuallyPaused = true;
 
-musicToggle.textContent = "▶ Play";
- setStatus("♫ Alfaaz · Paused");
+  audio.pause();
 
-musicPrompt.hidden = true;
- }
+  musicToggle.textContent = "▶ Play";
+
+  setStatus("♫ Alfaaz · Paused");
+
+  musicPrompt.hidden = true;
+}
 
 /* REPLAY MUSIC */
 
 function restartMusic() {
- audio.currentTime = 0;
- musicPlay();
- }
+
+  audio.currentTime = 0;
+
+  musicPlay();
+}
 
 /* PLAY / PAUSE BUTTON */
 
-musicToggle.addEventListener("click", function () {
- if (audio.paused) {
- musicPlay();
- } else {
- musicPause();
- }
- });
+musicToggle.addEventListener("click", function() {
+
+  if (audio.paused) {
+    musicPlay();
+  } else {
+    musicPause();
+  }
+
+});
 
 /* REPLAY BUTTON */
 
 musicReplay.addEventListener(
- "click",
- restartMusic
- );
+  "click",
+  restartMusic
+);
 
 /* TAP TO PLAY PROMPT */
 
 musicPromptButton.addEventListener(
- "click",
- musicPlay
- );
+  "click",
+  musicPlay
+);
 
 /* MUSIC EVENTS */
 
-audio.addEventListener("playing", function () {
- musicToggle.textContent = "Ⅱ Pause";
- setStatus("♫ Alfaaz · Playing");
- musicPrompt.hidden = true;
- });
+audio.addEventListener("playing", function() {
 
-audio.addEventListener("pause", function () {
- musicToggle.textContent = "▶ Play";
+  musicToggle.textContent = "Ⅱ Pause";
 
-if (manuallyPaused) {
- setStatus("♫ Alfaaz · Paused");
- }
- });
+  setStatus("♫ Alfaaz · Playing");
 
-audio.addEventListener("waiting", function () {
- setStatus("♫ Loading Alfaaz…");
- });
+  musicPrompt.hidden = true;
 
-audio.addEventListener("error", function () {
- musicToggle.textContent = "▶ Play";
- setStatus("MP3 file not found");
- musicPrompt.hidden = true;
- });
+});
+
+audio.addEventListener("pause", function() {
+
+  musicToggle.textContent = "▶ Play";
+
+  if (manuallyPaused) {
+    setStatus("♫ Alfaaz · Paused");
+  }
+
+});
+
+audio.addEventListener("waiting", function() {
+
+  setStatus("♫ Loading Alfaaz…");
+
+});
+
+audio.addEventListener("error", function() {
+
+  musicToggle.textContent = "▶ Play";
+
+  setStatus("MP3 file not found");
+
+  musicPrompt.hidden = true;
+
+});
 
 /* ATTEMPT AUTOPLAY */
 
-window.addEventListener("load", function () {
- if (!manuallyPaused) {
- musicPlay();
- }
- });
+window.addEventListener("load", function() {
 
-</script> </body>
- </html>
+  if (!manuallyPaused) {
+    musicPlay();
+  }
 
+});
+
+</script>
+
+</body>
+</html>
